@@ -5,7 +5,7 @@ This git repo is for Linux kernel 4.11.8 on the Utilite Pro PC.
 Quick summary:
 What works:
 1) Both ethernet interfaces.
-2) Bridge and IP Tables enabled in the config.
+2) Bridge and IP Tables enabled in the Linux kernel ./arch/arm/configs/utilite_defconfig.
 3) Console port
 4) If you install armhf kernel, you can use the latest ubuntu xenial ports.ubuntu.com
 5) Boot Linux from the SD card  (MMC)
