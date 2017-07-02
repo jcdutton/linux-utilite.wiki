@@ -5,15 +5,16 @@ This git repo is for Linux kernel 4.11.8 on the Utilite Pro PC.
 Quick summary:
 What works:
 1) Both ethernet interfaces.
-2) Console port
-3) If you install armhf kernel, you can use the latest ubuntu xenial ports.ubuntu.com
-4) Boot Linux from the SD card  (MMC)
-5) Boot Linux from internal SSD (SATA)
-6) The ./arch/arm/configs/utilite_defconfig supports filesystems ext2,ext4,btrfs.
+2) Bridge and IP Tables enabled in the config.
+3) Console port
+4) If you install armhf kernel, you can use the latest ubuntu xenial ports.ubuntu.com
+5) Boot Linux from the SD card  (MMC)
+6) Boot Linux from internal SSD (SATA)
+7) The ./arch/arm/configs/utilite_defconfig supports filesystems ext2,ext4,btrfs.
 
 What does not work:
 1) The HDMI display output  (See Issue#1)
-2) Access to the UBoot partitions from within Linux
+2) Access to the UBoot partitions from within Linux. E.g. access to the uboot environment config.
 3) The reset button
 4) Anything else not mentioned on the "What works" section!!!
 
