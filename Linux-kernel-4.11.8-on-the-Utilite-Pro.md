@@ -11,6 +11,7 @@ What works:
 5) Boot Linux from the SD card  (MMC)
 6) Boot Linux from internal SSD (SATA)
 7) The ./arch/arm/configs/utilite_defconfig supports filesystems ext2,ext4,btrfs.
+8) USB ports.
 
 What does not work:
 1) The HDMI display output  (See Issue#1)
