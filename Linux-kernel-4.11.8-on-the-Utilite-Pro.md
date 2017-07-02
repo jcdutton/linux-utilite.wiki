@@ -13,12 +13,12 @@ What works:
 7) The ./arch/arm/configs/utilite_defconfig supports filesystems ext2,ext4,btrfs.
 8) USB ports.
 9) Sound output.
+10) Power/reset button.  Using acpid, can be set to poweroff or reboot.
 
 What does not work:
 1) The HDMI display output  (See Issue#1)
 2) Access to the UBoot partitions from within Linux. E.g. access to the uboot environment config.
-3) The reset button
-4) Anything else not mentioned on the "What works" section!!!
+3) Anything else not mentioned on the "What works" section!!!
 
 
 
