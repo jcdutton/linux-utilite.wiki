@@ -1,6 +1,7 @@
 # Welcome to the linux-utilite wiki!
 
 This git repo is for Linux kernel 4.11.8 on the Utilite Pro PC.
+Use the "linux-utilite" branch.
 
 Quick summary:
 What works:
