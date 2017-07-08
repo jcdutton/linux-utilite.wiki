@@ -19,8 +19,8 @@ What works:
 10) Power/reset button.  Using acpid, can be set to poweroff or reboot.
 
 What does not work:
-1) The HDMI display output  (See Issue#1)
-2) Access to the UBoot partitions from within Linux. E.g. access to the uboot environment config.
+1) The HDMI display output  (See Issue#1. Almost working. Device Tree issue)
+2) Access to the UBoot partitions from within Linux. E.g. access to the uboot environment config. (Device tree issue)
 3) Anything else not mentioned on the "What works" section!!!
 
 
