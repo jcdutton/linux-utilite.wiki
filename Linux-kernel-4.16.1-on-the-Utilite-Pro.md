@@ -22,6 +22,7 @@ What works:
 What does not work:
 1) Access to the UBoot partitions from within Linux. E.g. access to the uboot environment config. (Device tree issue)
 2) Wifi network interface. (Device tree issue)
+3) Analogue sound output does not work. No sure why.
 3) Anything else not mentioned on the "What works" section!!!
 
 
