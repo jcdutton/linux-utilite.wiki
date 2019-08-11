@@ -17,7 +17,7 @@ What works:
 8) USB ports.
 9) Sound output. (some)
 10) Power/reset button.  Using acpid, can be set to poweroff or reboot.
-11) HMDI display output works with the open source etnaviv driver.
+11) HDMI display output works with the open source etnaviv driver.
 
 What does not work:
 1) Access to the UBoot partitions from within Linux. E.g. access to the uboot environment config. (Device tree issue)
