@@ -1,8 +1,8 @@
 # Welcome to the linux-utilite wiki!
 
-This git repo is for Linux kernel 5.2.3 on the Utilite Pro PC.
+This git repo is for Linux kernel 5.2.8 on the Utilite Pro PC.
 
-Use the "v5.2.3-utilite" branch.
+Use the "v5.2.8-utilite" branch.
 
 Quick summary:
 
@@ -18,11 +18,11 @@ What works:
 9) Sound output. (some)
 10) Power/reset button.  Using acpid, can be set to poweroff or reboot.
 11) HDMI display output works with the open source etnaviv driver.
+12) Access to the UBoot partitions from within Linux. E.g. access to the uboot environment config.
 
 What does not work:
-1) Access to the UBoot partitions from within Linux. E.g. access to the uboot environment config. (Device tree issue)
-2) Wifi network interface. (Device tree issue)
-3) Analogue sound output does not work. No sure why.
+1) WiFi network interface. (Device tree issue)
+2) Analogue sound output does not work. No sure why.
 3) Anything else not mentioned on the "What works" section!!!
 
 
