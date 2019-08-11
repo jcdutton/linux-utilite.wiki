@@ -1,6 +1,7 @@
 Here is a sample uboot environment.
 Notice how the MAC addresses are set using ethaddr and eth1addr.
 
+`
 CM-FX6 # printenv
 autoload=no
 baudrate=115200
@@ -51,3 +52,4 @@ video_v4l=cm_fx6_v4l_msize=128M vmalloc=256M
 
 Environment size: 2367/8188 bytes
 CM-FX6 # 
+'
