@@ -1,8 +1,8 @@
 # Welcome to the linux-utilite wiki!
 
-This git repo is for Linux kernel 4.16.1 on the Utilite Pro PC.
+This git repo is for Linux kernel 5.2.3 on the Utilite Pro PC.
 
-Use the "v4.16.1-utilite" branch.
+Use the "v5.2.3-utilite" branch.
 
 Quick summary:
 
